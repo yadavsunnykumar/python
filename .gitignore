@@ -1,0 +1,15 @@
+.venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.pyi
+
+.DS_Store
+
+.env
+*.env
+
+.vscode
+
+
